@@ -60,3 +60,4 @@ One row per daily GitHub Actions run (`.github/workflows/crawl.yml`).
 | 2026-12-08 02:16 | 9/12 | 2,242 | 25 | 39 | 57 | 20 | 2 | 10 | 22.4 | 14.03 | ServiceNow, NVIDIA, Rotto |
 | 2026-12-08 23:38 | 9/12 | 2,230 | 31 | 42 | 56 | 20 | 1 | 10 | 28.0 | 12.53 | ServiceNow, NVIDIA, Rotto |
 | 2026-12-10 03:19 | 10/12 | 2,238 | 39 | 26 | 977 | 30 | 0 | 11 | 28.2 | 9.71 | NVIDIA, Rotto |
+| 2026-12-11 05:58 | 10/12 | 2,219 | 24 | 22 | 50 | 28 | 2 | 14 | 27.5 | 10.53 | NVIDIA, Rotto |
